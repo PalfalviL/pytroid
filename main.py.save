@@ -1,0 +1,7 @@
+import pygame
+"Starting Asteroids!"def main():
+    print("Hello from pytroid!")
+
+
+if __name__ == "__main__":
+    main()
